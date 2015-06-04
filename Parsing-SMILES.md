@@ -1,11 +1,23 @@
- <table>
+<style>
+ table { table-layout: fixed; }
+ table th, table td { overflow: hidden; }
 
-<th>#</th>
-<th>SMILES</th>
-<th>Category</th>
-<th>Type</th>
-<th>&Delta;MW < 0.1</th>
+</style>
 
+<table class="span12">
+
+<thead>
+<tr>
+<th style="width: 15%">#</th>
+<th style="width: 15%">SMILES</th>
+<th style="width: 25%">Category</th>
+<th style="width: 25%">Type</th>
+<th style="width: 15%"> &Delta;MW</th>
+</tr>
+</thead>
+
+<tbody>
+<tr></tr>
 <tr><td colspan="5"></td></tr>
 
 <tr>
@@ -495,5 +507,5 @@
 <td align="center">PASS</tr>
 </tr>
 <tr><td colspan="5"></td></tr>
-
+</tbody>
 </table>
