@@ -1,10 +1,10 @@
- <table style="width:100%">
+ <table>
 
 <th>#</th>
 <th>SMILES</th>
 <th>Category</th>
 <th>Type</th>
-<th>MW</th>
+<th>&Delta;MW < 0.1</th>
 
 <tr><td colspan="5"></td></tr>
 
@@ -213,7 +213,7 @@
 <td align="center">27</td>
 <td align="center">[C@H]1=[C@@H][C@@H]=[C@@H][C@@H]=[C@@H][C@@H]=[C@@H]1</td>
 <td align="center">Advanced</td>
-<td align="center"><b>FAIL</b></tr>
+<td align="center">PASS</tr>
 </tr>
 <tr><td colspan="5"></td></tr>
 
@@ -326,7 +326,7 @@
 <td align="center">41</td>
 <td align="center">CCOC(Cl)C1C[14C](I)C1NOCC(C)CCC</td>
 <td align="center">Advanced</td>
-<td align="center"><b>FAIL</b></tr>
+<td align="center">PASS</tr>
 </tr>
 <tr><td colspan="5"></td></tr>
 
